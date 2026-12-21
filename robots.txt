@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://faizan.is-a.dev/portfolio/sitemap.xml
