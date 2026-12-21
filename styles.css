@@ -474,6 +474,7 @@ a.work-card--cta:hover { background: var(--cobalt-deep); border-color: var(--cob
   object-fit: cover;
   object-position: top center;
 }
+.browser img.browser__img--left { object-position: left top; }
 
 .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 18px; }
 .stat {
